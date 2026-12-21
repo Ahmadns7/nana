@@ -8,3 +8,11 @@ app/build/
 .DS_Store
 app/src/main/assets/model/
 /site/.vercel
+
+# Signing material and secrets (never commit)
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
